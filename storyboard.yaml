@@ -1,0 +1,113 @@
+storyboard:
+  title: "Sample Storyboard"
+  format_version: "1.0"
+  canvas:
+    width: 1920
+    height: 1080
+    safe_area:
+      top: 72
+      right: 96
+      bottom: 72
+      left: 96
+
+  panel_layouts:
+    full_bleed:
+      description: "One panel covering the full page."
+      panels:
+        - id: main
+          x: 0
+          y: 0
+          width: 1920
+          height: 1080
+
+    two_column:
+      description: "Two equal-width panels with a gutter."
+      panels:
+        - id: left
+          x: 96
+          y: 120
+          width: 840
+          height: 840
+        - id: right
+          x: 984
+          y: 120
+          width: 840
+          height: 840
+
+    three_panel:
+      description: "Large hero panel with two smaller supporting panels."
+      panels:
+        - id: hero
+          x: 96
+          y: 120
+          width: 1072
+          height: 840
+        - id: top_right
+          x: 1216
+          y: 120
+          width: 608
+          height: 396
+        - id: bottom_right
+          x: 1216
+          y: 564
+          width: 608
+          height: 396
+
+    four_grid:
+      description: "Four equal panels in a 2x2 grid."
+      panels:
+        - id: top_left
+          x: 96
+          y: 120
+          width: 840
+          height: 396
+        - id: top_right
+          x: 984
+          y: 120
+          width: 840
+          height: 396
+        - id: bottom_left
+          x: 96
+          y: 564
+          width: 840
+          height: 396
+        - id: bottom_right
+          x: 984
+          y: 564
+          width: 840
+          height: 396
+
+  pages:
+    - id: page_001
+      title: "Opening scene"
+      layout: full_bleed
+      panels:
+        main:
+          shot: "Wide establishing shot"
+          action: "Introduce the location and mood."
+          notes: "Use this panel for the key visual that sets the tone."
+
+    - id: page_002
+      title: "Conversation"
+      layout: two_column
+      panels:
+        left:
+          shot: "Medium shot"
+          action: "Character A starts the conversation."
+        right:
+          shot: "Reverse medium shot"
+          action: "Character B reacts."
+
+    - id: page_003
+      title: "Action beat"
+      layout: three_panel
+      panels:
+        hero:
+          shot: "Dynamic wide shot"
+          action: "Main action moment."
+        top_right:
+          shot: "Close-up"
+          action: "Show the character's reaction."
+        bottom_right:
+          shot: "Detail insert"
+          action: "Highlight an important object or clue."
